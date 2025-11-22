@@ -1,0 +1,20 @@
+diff --git a/dist/types/jsx/dom/jsx-dev-runtime.d.ts b/dist/types/jsx/dom/jsx-dev-runtime.d.ts
+index 5e807c80c9c0479ee2d2e4dc48350788e86d7205..2316d31b713156d36af589bc1ecedcd95666f61d 100644
+--- a/dist/types/jsx/dom/jsx-dev-runtime.d.ts
++++ b/dist/types/jsx/dom/jsx-dev-runtime.d.ts
+@@ -3,5 +3,6 @@
+  * This module provides the `hono/jsx/dom` dev runtime.
+  */
+ import type { JSXNode, Props } from '../base';
++export type { JSX } from '../base';
+ export declare const jsxDEV: (tag: string | Function, props: Props, key?: string) => JSXNode;
+ export declare const Fragment: (props: Record<string, unknown>) => JSXNode;
+diff --git a/dist/types/jsx/dom/jsx-runtime.d.ts b/dist/types/jsx/dom/jsx-runtime.d.ts
+index fac309084c1bb6b8e6054a6acec2e37ea007f885..884ccb99a4e3b2103f77697e4e7b5a22ac373c80 100644
+--- a/dist/types/jsx/dom/jsx-runtime.d.ts
++++ b/dist/types/jsx/dom/jsx-runtime.d.ts
+@@ -4,3 +4,4 @@
+  */
+ export { jsxDEV as jsx, Fragment } from './jsx-dev-runtime';
+ export { jsxDEV as jsxs } from './jsx-dev-runtime';
++export type { JSX } from './jsx-dev-runtime';
